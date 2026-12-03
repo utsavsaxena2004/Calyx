@@ -6,7 +6,7 @@
 
 **A zero-dependency, single-file interactive botanical typography studio built with HTML5 Canvas and vanilla JavaScript.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Calyx-111111?style=for-the-badge)](https://calyx.vercel.app)
+[![Live Demo](https://calyx-one-umber.vercel.app/)](https://calyx-one-umber.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F3EEE4?style=for-the-badge)](./LICENSE)
 
 </div>
